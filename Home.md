@@ -1,6 +1,6 @@
 # Setup
 
-- Add a macro flag to the compiler flags: `-DGENDIM
+- Add a macro flag to the compiler flags: `-DGENDIM`
 
   Best to do this in the relevant arch/*defs file; adding it in the
   project makefile won't build the library with the flag, since the
@@ -20,11 +20,10 @@
 
 # Benchmarks 
 
-3D case
-
-Case used: tests/hd/benchmark_KH3D
+Test case used: tests/hd/benchmark_KH3D
 
 base: master branch (244c677), april 29 2024, with one fix (`usr_init_one_grid => initonegrid_usr` in mod_usr.t)
+Roughly equivalent to version 3.1
 
 Parameters:
   Block and domain sizes: 16 & 64.
