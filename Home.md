@@ -48,3 +48,14 @@ generic-nd: 15.353 sec
 
 # Platform: M1, macbook pro, 16 GB, macOS 14.6.1
 
+One core
+
+base: 15.552 sec
+
+generic-nd: 14.678 sec
+
+Four cores
+
+base: 4.694 sec
+
+generic-nd: 4.652 sec
